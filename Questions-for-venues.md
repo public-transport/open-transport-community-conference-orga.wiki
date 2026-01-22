@@ -5,7 +5,7 @@ The following are all topics that came up in the past or might be relevant to kn
 ## Rooms
 
 * How many rooms are available? How many people fit into each of those?
-* What chair/seat layouts do they have?
+* What chair/seat layouts do they have? Are we allowed to rearrange them?
 * What audio/video equipment is available in those rooms?
     * Projector, large screen or similar
     * Microphones/speakers
