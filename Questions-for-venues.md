@@ -20,6 +20,7 @@ The following are all topics that came up in the past or might be relevant to kn
     * e.g.: requirement for a list of named participants
 * Wheelchair accessibility of the venue and the rooms, availability of a wheelchair accessible toilet
 * Wi-Fi access for participant at the venue
+* Is the venue easily reachable by public transport?
 
 ## Time
 
